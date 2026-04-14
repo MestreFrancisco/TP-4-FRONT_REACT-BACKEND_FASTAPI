@@ -1,0 +1,67 @@
+# =========================
+# 🐍 Python (BackEnd)
+# =========================
+
+# Entorno virtual
+BackEnd/venv/
+venv/
+.env
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de entorno
+.env
+.env.*
+
+# Base de datos (si usás sqlite)
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# =========================
+# ⚛️ React / Node (FrontEnd)
+# =========================
+
+# Node modules
+FrontEnd/node_modules/
+node_modules/
+
+# Build
+FrontEnd/dist/
+FrontEnd/build/
+
+# Cache
+FrontEnd/.vite/
+.vite/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# 🧠 VS Code / IDE
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+# 🧾 Sistema operativo
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# 🔒 Otros
+# =========================
+
+*.env
+*.local
